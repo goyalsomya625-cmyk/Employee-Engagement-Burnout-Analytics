@@ -56,8 +56,9 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # Load dataset
-BASE_DIR = Path(__file__).resolve().parent.parent
-DATA_FILE = BASE_DIR / "Dataset" / "Employee_Engagement_Final_Analysis.csv"
+
+BASE_DIR = Path(__file__).resolve().parent
+DATA_FILE = BASE_DIR / "Employee_Engagement_Final_Analysis.csv"
 
 @st.cache_data
 def load_data():
